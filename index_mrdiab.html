@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#160d11">
+<meta name="description" content="MrDiab | مستر دياب — ضحك وهري وجيمينج وريأكت وأنمي وأفلام ومسلسلات.">
+<title>MrDiab | مستر دياب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b8ff28'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-size='38' font-weight='900' fill='%23160d11' font-family='Arial'%3ED%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#160d11;--panel:#24151c;--pink:#ff477e;--lime:#b8ff28;--cream:#fff0df;--muted:#c7b7bd;--line:#ffffff20;--font:'Cairo',sans-serif;--mono:'Space Mono',monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--font);overflow-x:hidden}a{text-decoration:none;color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:900}.logo i{font:700 20px var(--mono);font-style:normal;background:var(--lime);color:#160d11;width:39px;height:39px;display:grid;place-items:center;border-radius:12px;transform:rotate(-5deg)}.links{display:flex;gap:26px;color:var(--muted);font-size:14px}.links a:hover{color:var(--lime)}.pill{background:var(--lime);color:#160d11;padding:11px 18px;border-radius:8px;font-weight:900;display:inline-flex;align-items:center;gap:8px;transition:.2s}.pill:hover{transform:translateY(-3px);box-shadow:4px 4px 0 var(--pink)}.pill.outline{background:transparent;color:var(--cream);border:1px solid #ffffff50}
+.hero{padding:78px 0 68px;display:grid;grid-template-columns:1fr .9fr;gap:40px;align-items:center;min-height:600px;position:relative}.kicker{font:700 11px var(--mono);color:var(--lime);letter-spacing:2px}.hero h1{font-size:clamp(54px,8vw,94px);line-height:1.05;margin:17px 0;font-weight:900;letter-spacing:-2px}.hero h1 span{color:var(--pink);text-shadow:4px 4px 0 #69233d}.hero p{font-size:17px;line-height:2;color:var(--muted);max-width:510px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.stats{display:flex;gap:32px;margin-top:42px}.stats b{display:block;font:700 23px var(--mono);color:var(--lime)}.stats small{color:#a9959e}
+.art{height:420px;position:relative;display:grid;place-items:center}.halo{width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,#ff477e 0,#8e244b 35%,#3c1728 62%,transparent 70%);position:absolute;filter:drop-shadow(0 0 45px #ff477e55);animation:breathe 4s ease-in-out infinite}.avatar{width:220px;height:240px;background:linear-gradient(145deg,#ffe0bd,#b76b4c);border:9px solid #160d11;border-radius:48% 48% 38% 38%;position:relative;z-index:1;box-shadow:12px 15px 0 #b8ff28;overflow:hidden}.avatar:before{content:"";position:absolute;top:-15px;left:5px;width:190px;height:95px;background:#21151a;border-radius:50% 50% 20% 20%;box-shadow:inset 0 -15px #39232a}.eyes{position:absolute;top:100px;left:35px;right:35px;display:flex;justify-content:space-between}.eyes i{width:55px;height:58px;border:5px solid #171115;border-radius:50%;background:#fff;position:relative}.eyes i:after{content:"";position:absolute;width:23px;height:23px;background:#151015;border-radius:50%;left:15px;top:16px}.nose{position:absolute;top:150px;left:95px;width:24px;height:20px;border-radius:50%;background:#a85d4b}.beard{position:absolute;bottom:-35px;left:27px;width:150px;height:95px;background:#24151b;border-radius:20% 20% 50% 50%}.mouth{position:absolute;bottom:34px;left:82px;width:55px;height:13px;border-radius:0 0 25px 25px;background:#fff;z-index:2}.googly{position:absolute;top:24px;right:4%;font-size:52px;animation:float 3s ease-in-out infinite}.spark{position:absolute;color:var(--lime);font-size:35px;animation:spin 9s linear infinite}.s1{left:7%;top:18%}.s2{right:8%;bottom:14%;color:var(--pink)}.sticker{position:absolute;background:var(--lime);color:#171015;padding:8px 12px;font:700 11px var(--mono);z-index:2;transform:rotate(7deg);right:0;bottom:18%}.sticker.two{right:auto;left:0;top:17%;background:var(--pink);transform:rotate(-8deg)}
+.strip{background:var(--lime);color:#170f13;padding:19px 0;overflow:hidden;white-space:nowrap;font:700 13px var(--mono);letter-spacing:2px}.strip span{display:inline-block;animation:marquee 22s linear infinite}
+section.block{padding:85px 0}.section-title{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}.section-title h2{font-size:clamp(37px,5vw,58px);line-height:1.1;margin:12px 0 0}.section-title p{max-width:390px;color:var(--muted);line-height:1.9;margin:0}.about{background:#f6e9dc;color:#21151a}.about .kicker{color:#bd315d}.about .section-title p{color:#66535a}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{min-height:205px;padding:24px;border-radius:13px;background:#ffcfdb;position:relative;overflow:hidden}.tile:nth-child(2){background:#d7f58b}.tile:nth-child(3){background:#d6caff}.tile small{font:700 10px var(--mono);opacity:.65}.tile h3{font-size:25px;margin:23px 0 7px}.tile p{line-height:1.8;margin:0;color:#514047}.tile strong{position:absolute;left:15px;bottom:-24px;font:700 80px var(--mono);opacity:.12}
+.content{background:#25131c}.content .kicker{color:var(--pink)}.genres{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.genre-main{background:var(--pink);color:#1b0e14;padding:32px;border-radius:14px;min-height:320px;position:relative;overflow:hidden}.genre-main h3{font-size:39px;line-height:1.2;max-width:440px;margin:30px 0 10px}.genre-main p{line-height:1.9;max-width:420px}.genre-main:after{content:"LOL";position:absolute;bottom:-60px;left:10px;font:900 140px var(--mono);opacity:.12}.genre-side{display:grid;grid-template-columns:1fr 1fr;gap:14px}.genre{border:1px solid var(--line);border-radius:14px;padding:22px;background:#321d29;display:flex;flex-direction:column;justify-content:space-between;min-height:150px}.genre:nth-child(2){background:#b8ff28;color:#171015}.genre:nth-child(3){background:#7463d9}.genre:nth-child(4){background:#f3c58e;color:#24151a}.genre b{font-size:23px}.genre span{font:700 10px var(--mono);opacity:.65}
+.collab{background:#ffcfdb;color:#21151a}.collab .kicker{color:#a5244b}.collab .section-title p{color:#614750}.collab-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.collab h2{font-size:clamp(40px,5vw,65px);line-height:1.15;margin:15px 0}.collab-copy p{line-height:2;color:#5d424b}.offer{background:#21151a;color:var(--cream);padding:30px;border-radius:14px;box-shadow:10px 10px 0 var(--lime)}.offer h3{font-size:25px;margin:0 0 20px}.offer-row{display:flex;gap:14px;padding:14px 0;border-top:1px solid #ffffff22;align-items:center}.offer-row i{font:700 12px var(--mono);font-style:normal;color:var(--lime)}.offer-row b{display:block}.offer-row small{color:#b9aab0}
+.contact{padding:80px 0;background:#130b0f}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{font-size:clamp(38px,6vw,65px);line-height:1.1;margin:12px 0}.contact p{color:var(--muted);line-height:1.9;max-width:480px}.footer{border-top:1px solid var(--line);padding:22px 0;color:#a38e97;font:10px var(--mono)}.footer .wrap{display:flex;justify-content:space-between;gap:15px}
+@keyframes float{50%{transform:translateY(-14px) rotate(7deg)}}@keyframes breathe{50%{transform:scale(1.06);filter:drop-shadow(0 0 65px #ff477e88)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes marquee{to{transform:translateX(-35%)}}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:45px 0}.art{grid-row:1;height:330px}.halo{width:270px;height:270px}.avatar{transform:scale(.85)}.hero-copy{text-align:center}.hero p{margin-inline:auto}.buttons,.stats{justify-content:center}.section-title{display:block}.section-title p{margin-top:16px}.tiles{grid-template-columns:1fr}.tile{min-height:175px}.genres,.collab-grid{grid-template-columns:1fr}.genre-main{min-height:270px}.contact-inner{display:block}.contact-inner .buttons{justify-content:flex-start;margin-top:25px}}
+@media(max-width:470px){.wrap{width:calc(100% - 28px)}header{height:66px}.hero h1{font-size:57px}.art{height:290px}.halo{width:235px;height:235px}.avatar{transform:scale(.72)}.googly{font-size:38px}.stats{gap:17px}.stats b{font-size:18px}.stats small{font-size:10px}.genre-side{gap:9px}.genre{padding:16px;min-height:135px}.genre b{font-size:19px}.offer{padding:22px;box-shadow:6px 6px 0 var(--lime)}.footer .wrap{display:block;text-align:center}.footer span{display:block;margin:7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <a class="logo" href="#top"><i>MD</i><span>MrDiab <span style="color:var(--pink)">|</span> مستر دياب</span></a>
+ <nav class="links"><a href="#about">مين مستر دياب؟</a><a href="#content">المحتوى</a><a href="#collab">للرعاة</a></nav>
+ <a class="pill" href="https://www.youtube.com/channel/UCmLycJfBYRjxjYFy0F9Mb6A" target="_blank" rel="noopener">شاهد القناة ↗</a>
+</header>
+<main id="top">
+<section class="wrap hero">
+ <div>
+  <div class="kicker">WELCOME TO THE DIABVERSE</div>
+  <h1>ضحك وهري..<br><span>على أصوله!</span></h1>
+  <p>من الجيمينج والريأكت للأفلام والأنمي والمسلسلات والكارتون؛ هنا هتلاقي خلطة ترفيهية بطابع مستر دياب. ادخل اتفرج، اضحك، وخليك جزء من الحكاية.</p>
+  <div class="buttons"><a class="pill" href="https://www.youtube.com/channel/UCmLycJfBYRjxjYFy0F9Mb6A" target="_blank" rel="noopener">▶ اشترك في القناة</a><a class="pill outline" href="#collab">فرص الرعاية والتعاون</a></div>
+  <div class="stats"><div><b>8.59K</b><small>مشترك</small></div><div><b>83</b><small>فيديو</small></div><div><b>@mrdiab2502</b><small>على يوتيوب</small></div></div>
+ </div>
+ <div class="art" aria-label="رسم كرتوني مستوحى من صورة القناة"><div class="halo"></div><div class="avatar"><div class="eyes"><i></i><i></i></div><div class="nose"></div><div class="beard"></div><div class="mouth"></div></div><span class="googly">👀</span><span class="spark s1">✳</span><span class="spark s2">✦</span><span class="sticker">DIAB MODE: ON</span><span class="sticker two">NO BORING MOMENTS</span></div>
+</section>
+<div class="strip"><span>GAMING ✳ REACTION ✳ MOVIES ✳ ANIME ✳ SERIES ✳ CARTOON ✳ GAMING ✳ REACTION ✳ MOVIES ✳ ANIME ✳ SERIES ✳</span></div>
+<section class="block about" id="about"><div class="wrap">
+ <div class="section-title"><div><div class="kicker">THE GUY BEHIND THE CHAOS</div><h2>مين مستر دياب؟</h2></div><p>صانع محتوى بيحب الضحك والهري والترفيه. القناة مساحة مفتوحة لعوالم مختلفة، من الألعاب للشاشة الكبيرة، بروح خفيفة وشخصية مميزة.</p></div>
+ <div class="tiles">
+  <article class="tile"><small>01 / PERSONALITY</small><h3>الهري فن!</h3><p>تعليقات وتفاعلات ومواقف تخلي المحتوى أقرب لقعدة صحاب.</p><strong>:D</strong></article>
+  <article class="tile"><small>02 / VARIETY</small><h3>كل يوم مود</h3><p>تنوع في العوالم والموضوعات؛ دايمًا فيه حاجة جديدة تتشاف.</p><strong>?!</strong></article>
+  <article class="tile"><small>03 / COMMUNITY</small><h3>إنت من الشلة</h3><p>المشاهدة بداية الحكاية، والتفاعل بيكملها.</p><strong>+1</strong></article>
+ </div>
+</div></section>
+<section class="block content" id="content"><div class="wrap">
+ <div class="section-title"><div><div class="kicker">PICK YOUR ENTERTAINMENT</div><h2>هتتفرج على إيه؟</h2></div><p>مجموعة من العوالم اللي بتتقاطع في محتوى القناة. اختار المود واستعد للضحك.</p></div>
+ <div class="genres">
+  <article class="genre-main"><div class="kicker" style="color:#35131f">YOUR NEXT VIDEO</div><h3>من الجيم لحد آخر مشهد.. مفيش ملل.</h3><p>جيمينج، ريأكت، أفلام، أنمي، مسلسلات وكارتون — افتح القناة واختار مغامرتك.</p><a class="pill" style="background:#160d11;color:white" href="https://www.youtube.com/channel/UCmLycJfBYRjxjYFy0F9Mb6A/videos" target="_blank" rel="noopener">شوف الفيديوهات ↗</a></article>
+  <div class="genre-side"><div class="genre"><span>01 / PLAY</span><b>Gaming 🎮</b></div><div class="genre"><span>02 / REACT</span><b>ريأكت 👀</b></div><div class="genre"><span>03 / WATCH</span><b>أفلام وأنمي 🍿</b></div><div class="genre"><span>04 / BINGE</span><b>مسلسلات وكارتون 📺</b></div></div>
+ </div>
+</div></section>
+<section class="block collab" id="collab"><div class="wrap collab-grid">
+ <div class="collab-copy"><div class="kicker">BRANDS, LET'S TALK</div><h2>خلّي إعلانك<br>جزء من الضحكة.</h2><p>عندك براند أو منتج وبتدور على تعاون مع صانع محتوى؟ نقدر نناقش أفكار رعاية وظهور إعلاني تناسب طبيعة المحتوى والجمهور، من غير ما التجربة تفقد روحها.</p><a class="pill" href="https://www.youtube.com/channel/UCmLycJfBYRjxjYFy0F9Mb6A" target="_blank" rel="noopener">تواصل عبر القناة ↗</a></div>
+ <div class="offer"><h3>مساحات تعاون مقترحة</h3><div class="offer-row"><i>01</i><div><b>رعاية فيديو</b><small>ظهور العلامة داخل محتوى مختار</small></div></div><div class="offer-row"><i>02</i><div><b>دمج إعلاني</b><small>تقديم المنتج بأسلوب مناسب لطبيعة القناة</small></div></div><div class="offer-row"><i>03</i><div><b>حملات وشراكات</b><small>أفكار مخصصة حسب أهداف البراند</small></div></div></div>
+</div></section>
+<section class="contact"><div class="wrap contact-inner"><div><div class="kicker">SEE YOU IN THE COMMENTS</div><h2>يلا بينا؟</h2><p>لو لسه موصلتش للقناة، دي فرصتك. ولو جاي من أجل تعاون، أهلاً بيك في عالم مستر دياب.</p></div><div class="buttons"><a class="pill" href="https://www.youtube.com/channel/UCmLycJfBYRjxjYFy0F9Mb6A" target="_blank" rel="noopener">افتح يوتيوب ↗</a><a class="pill outline" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><span>© <span id="year"></span> MRDIAB — MADE FOR THE FUN.</span><span>THE DIABVERSE <span style="color:var(--lime)">■</span></span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(items=>items.forEach(x=>{if(x.isIntersecting){x.target.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'translateY(0)'}],{duration:600,easing:'ease-out',fill:'both'});io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.tile,.genre,.genre-main,.offer').forEach(el=>io.observe(el));
+</script>
+</body></html>
